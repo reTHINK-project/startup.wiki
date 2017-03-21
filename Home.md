@@ -6,3 +6,11 @@ The main goal of the reTHINK project is to design and prototype a new, non telec
 
 ***
 
+
+| Concepts  | Specifications | Development  |
+| ------------- | ------------- | ------------- |
+| * Hyper-linked Entities - Hyperties  | * reTHINK Framework Specifications | Content Cell |
+
+
+
+
