@@ -12,7 +12,7 @@
 
 **Tutorials**
 * Hyperty Concept Overview
-* Communication Control Overviwe
+* Communication Control Overview
 * Hyperty Development
 * Application Development
 * Message Nodes and Protostubs Development
