@@ -18,6 +18,7 @@
 * [Message Nodes and Protostubs Development]()
 
 **Installation**
+* [Quick installation guide](https://github.com/reTHINK-project/specs/blob/master/deployment/readme.md)
 
 **Demos**
 
