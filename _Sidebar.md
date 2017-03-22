@@ -3,7 +3,7 @@
 * bullet2
 
 **Specification**
-* [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs)
+* [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
 * bullet2
 
 **Development**
@@ -11,8 +11,8 @@
 * bullet2
 
 **Tutorials**
-* Hyperty Concept Overview
-* Communication Control Overview
-* Hyperty Development
-* Application Development
-* Message Nodes and Protostubs Development
+* [Hyperty Concept Overview](https://github.com/reTHINK-project/specs/blob/master/tutorials/hyperty.md)
+* [Communication Control Overview](https://github.com/reTHINK-project/specs/blob/master/tutorials/comm-setup.md)
+* [Hyperty Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-hyperties.md)
+* [Application Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-apps.md)
+* [Message Nodes and Protostubs Development]()
