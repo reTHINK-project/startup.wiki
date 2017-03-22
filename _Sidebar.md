@@ -2,7 +2,7 @@
 * [Hyper-linked Entities - Hyperties](https://github.com/reTHINK-project/specs/blob/master/tutorials/hyperty.md)
 * bullet2
 
-**Specification**
+**Specifications**
 * [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
 * bullet2
 
@@ -16,3 +16,11 @@
 * [Hyperty Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-hyperties.md)
 * [Application Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-apps.md)
 * [Message Nodes and Protostubs Development]()
+
+**Installation**
+
+**Demos**
+
+**Toolkits**
+
+**Surveys**
