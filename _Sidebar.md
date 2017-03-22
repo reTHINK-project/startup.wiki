@@ -3,7 +3,7 @@
 * bullet2
 
 **Specification**
-* reTHINK Framework Specifications
+* [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs)
 * bullet2
 
 **Development**
