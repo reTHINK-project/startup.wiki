@@ -17,13 +17,13 @@ Protocol on-the-fly leverages the code on-demand support by Web runtimes (eg Jav
 
 **References**
 
-Microservices - https://martinfowler.com/articles/microservices.html
+* Microservices - https://martinfowler.com/articles/microservices.html
 
-Distributed Communications Networks - http://www.rand.org/pubs/research_memoranda/RM3420.html
+* Distributed Communications Networks - http://www.rand.org/pubs/research_memoranda/RM3420.html
 
 
 **Articles**
 
-Walled gardens look rosy for Facebook, Apple – and would-be censors - https://www.theguardian.com/technology/2012/apr/17/walled-gardens-facebook-apple-censors
+* Walled gardens look rosy for Facebook, Apple – and would-be censors - https://www.theguardian.com/technology/2012/apr/17/walled-gardens-facebook-apple-censors
 
-A decentralized web would give power back to the people online - https://techcrunch.com/2016/10/09/a-decentralized-web-would-give-power-back-to-the-people-online/
+* A decentralized web would give power back to the people online - https://techcrunch.com/2016/10/09/a-decentralized-web-would-give-power-back-to-the-people-online/
