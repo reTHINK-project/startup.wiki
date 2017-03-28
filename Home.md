@@ -14,11 +14,11 @@ The main goal of the reTHINK project is to design and prototype a new, non telec
 <td width="20%">Deployment<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/network-construction.png"></a></td>
 </tr>
 <tr valign="top">
-<td width="20%">Startup<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="23" src="https://github.com/reTHINK-project/startup/blob/draft/home.png"></a></td>
+<td width="20%">Startup<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/home.png"></a></td>
 <td width="20%">Tutorials<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/file.png"></a></td>
 <td width="20%">Toolkits<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/configuration.png"></a></td>
 <td width="20%">Use cases<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/client-services.png"></a></td>
-<td width="20%">Demos<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/image2014-11-14%2017-12-18.png"></a></td></tr>
+<td width="20%">Demos<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="38" src="https://github.com/reTHINK-project/startup/blob/draft/image2014-11-14%2017-12-18.png"></a></td></tr>
 </table>
 
 
