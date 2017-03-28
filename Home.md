@@ -7,10 +7,10 @@ The main goal of the reTHINK project is to design and prototype a new, non telec
 
 <table>
 <tr valign="top">
-<td width="25%">Concepts<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="33" src="https://github.com/reTHINK-project/startup/blob/draft/lightbulb.png"></a></td>
-<td width="25%">Specifications<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="33" src="https://github.com/reTHINK-project/startup/blob/draft/txt.png"></a></td>
-<td width="25%">Architecture<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="33" src="https://github.com/reTHINK-project/startup/blob/draft/resources.png"></a></td>
-<td width="25%">Deployment<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="33" src="https://github.com/reTHINK-project/startup/blob/draft/network-construction.png"></a></td>
+<td width="25%">Concepts<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="23" src="https://github.com/reTHINK-project/startup/blob/draft/lightbulb.png"></a></td>
+<td width="25%">Specifications<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/txt.png"></a></td>
+<td width="25%">Architecture<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/resources.png"></a></td>
+<td width="25%">Deployment<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/network-construction.png"></a></td>
 </tr>
 </table>
 
