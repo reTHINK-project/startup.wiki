@@ -8,6 +8,6 @@ The platform architecture is defined in the following documents:
 
 * [Hyperty Interoperability](https://github.com/reTHINK-project/architecture/blob/master/docs/concepts/interoperability.md)
 
-*[High Level Functional Architecture](https://github.com/reTHINK-project/architecture/blob/master/docs/reference-arch/reference-architecture.md)
+* [High Level Functional Architecture](https://github.com/reTHINK-project/architecture/blob/master/docs/reference-arch/reference-architecture.md)
 
-*[Identity Management](https://github.com/reTHINK-project/architecture/blob/master/docs/dynamic-view/registration%20and%20login/readme.md)
+* [Identity Management](https://github.com/reTHINK-project/architecture/blob/master/docs/dynamic-view/registration%20and%20login/readme.md)
