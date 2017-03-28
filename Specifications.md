@@ -1,4 +1,4 @@
-The reThink Framework contains specifications for:
+The [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs) are composed of:
 
 * the decentralised communication framework specification that is used to support hyperty communication across domains dramatically reducing standardisation efforts thanks to the protocol-on-the-fly concept and to the P2P Reporter-Observer pattern.
 
