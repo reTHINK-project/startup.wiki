@@ -1,6 +1,6 @@
 [**Home**](https://github.com/reTHINK-project/startup/wiki)
 
-**Concepts**
+[**Concepts**](https://github.com/reTHINK-project/startup/wiki/Concepts)
 
 **Specifications**
 * [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
