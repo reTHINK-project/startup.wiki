@@ -1,12 +1,18 @@
-This repository contains specifications for:
+The reThink Framework contains specifications for:
 
-the decentralised communication framework specification that is used to support hyperty communication across domains dramatically reducing standardisation efforts thanks to the protocol-on-the-fly concept and to the P2P Reporter-Observer pattern.
-the runtime specification that is used to support Hyperties execution in multiple platforms including browsers, NodeJS and Smartphones.
-the trust and identity management specification that supports fully secured and trustful communication among Hyperties by using independent Identity Providers, giving the user full control of his Identity and personal data.
-the Quality of Service management specification that supports quality of service on-demand (work in progress).
-the specification on how to support multiparty / group communication
-the specification on how to interoperate with legacy services that are not compliant with reTHINK framework
-the service framework specification that provides some libraries to facilitate the development of Hyperties compliant with the specs.
+* the decentralised communication framework specification that is used to support hyperty communication across domains dramatically reducing standardisation efforts thanks to the protocol-on-the-fly concept and to the P2P Reporter-Observer pattern.
+
+* the runtime specification that is used to support Hyperties execution in multiple platforms including browsers, NodeJS and Smartphones.
+
+* the trust and identity management specification that supports fully secured and trustful communication among Hyperties by using independent Identity Providers, giving the user full control of his Identity and personal data.
+
+* the Quality of Service management specification that supports quality of service on-demand (work in progress).
+
+* the specification on how to support multiparty / group communication
+
+* the specification on how to interoperate with legacy services that are not compliant with reTHINK framework
+
+* the service framework specification that provides some libraries to facilitate the development of Hyperties compliant with the specs.
 
 
 
