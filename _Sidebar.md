@@ -1,4 +1,4 @@
-**Home**
+[**Home**](https://github.com/reTHINK-project/startup/wiki)
 
 **Concepts**
 
