@@ -7,6 +7,8 @@ The main goal of the reTHINK project is to design and prototype a new, non telec
 This project will enable any type of service delivery through specialized end-to-end network quality commitments, powered by specialized P2P and/or Cloud services (delivered as SaaS, PaaS or IaaS).
 
 
+#
+
 <table>
 <tr valign="top">
 <td width="20%">Concepts<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="23" src="https://github.com/reTHINK-project/startup/blob/draft/lightbulb.png"></a></td>
