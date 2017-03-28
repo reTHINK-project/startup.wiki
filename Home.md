@@ -11,7 +11,7 @@ This project will enable any type of service delivery through specialized end-to
 
 <table>
 <tr valign="top">
-<td width="20%">Concepts<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="23" src="https://github.com/reTHINK-project/startup/blob/draft/lightbulb.png"></a></td>
+<td width="20%">Concepts<br><a href="https://github.com/reTHINK-project/startup/wiki/Concepts"><img width="23" src="https://github.com/reTHINK-project/startup/blob/draft/lightbulb.png"></a></td>
 <td width="20%">Specifications<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/txt.png"></a></td>
 <td width="20%">Architecture<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/resources.png"></a></td>
 <td width="20%">Development<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/code.png"></a></td>
