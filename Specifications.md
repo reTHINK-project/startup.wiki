@@ -1,4 +1,4 @@
-* [reTHINK Framework Specifications
+* [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs)
 	
 * [Hyper-linked Entities - Hyperties
 (also Hyperty Concept Overview)
