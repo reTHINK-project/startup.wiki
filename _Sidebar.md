@@ -1,6 +1,6 @@
+**Home**
+
 **Concepts**
-* [Hyper-linked Entities - Hyperties](https://github.com/reTHINK-project/specs/blob/master/tutorials/hyperty.md)
-* bullet2
 
 **Specifications**
 * [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
