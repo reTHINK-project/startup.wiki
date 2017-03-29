@@ -1,8 +1,8 @@
 The [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs) are composed of:
 
-* the [Decentralised communication framework specification] (https://github.com/reTHINK-project/specs/blob/master/messaging-framework/readme.md) that is used to support hyperty communication across domains dramatically reducing standardisation efforts thanks to the protocol-on-the-fly concept and to the P2P Reporter-Observer pattern.
+* the [decentralised communication framework specification](https://github.com/reTHINK-project/specs/blob/master/messaging-framework/readme.md) that is used to support hyperty communication across domains dramatically reducing standardisation efforts thanks to the protocol-on-the-fly concept and to the P2P Reporter-Observer pattern.
 
-* the [Runtime specification](https://github.com/reTHINK-project/specs/blob/master/runtime/readme.md) that is used to support Hyperties execution in multiple platforms including browsers, NodeJS and Smartphones.
+* the [runtime specification](https://github.com/reTHINK-project/specs/blob/master/runtime/readme.md) that is used to support Hyperties execution in multiple platforms including browsers, NodeJS and Smartphones.
 
 * the trust and identity management specification that supports fully secured and trustful communication among Hyperties by using independent Identity Providers, giving the user full control of his Identity and personal data.
 
