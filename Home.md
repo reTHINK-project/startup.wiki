@@ -22,7 +22,7 @@ This project will enable any type of service delivery through specialized end-to
 <td width="20%">Tutorials<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="26" src="https://github.com/reTHINK-project/startup/blob/draft/glyphicon-book.png"></a></td>
 <td width="20%">Toolkits<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/configuration.png"></a></td>
 <td width="20%">Use cases<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="44" src="https://github.com/reTHINK-project/startup/blob/draft/usecase_icon.png"></a></td>
-<td width="20%">Demos<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="38" src="https://github.com/reTHINK-project/startup/blob/draft/demo_icon.png"></a></td></tr>
+<td width="20%">Demos<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="42" src="https://github.com/reTHINK-project/startup/blob/draft/demo_icon.png"></a></td></tr>
 </table>
 
 
