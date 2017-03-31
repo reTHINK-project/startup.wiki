@@ -4,15 +4,15 @@ The [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs)
 
 * the [runtime specification](https://github.com/reTHINK-project/specs/blob/master/runtime/readme.md) that is used to support Hyperties execution in multiple platforms including browsers, NodeJS and Smartphones.
 
-* the trust and identity management specification that supports fully secured and trustful communication among Hyperties by using independent Identity Providers, giving the user full control of his Identity and personal data.
+* the [trust and identity management specification](https://github.com/reTHINK-project/specs/tree/master/trust-management) that supports fully secured and trustful communication among Hyperties by using independent Identity Providers, giving the user full control of his Identity and personal data.
 
-* the Quality of Service management specification that supports quality of service on-demand (work in progress).
+* the [Quality of Service management specification](https://github.com/reTHINK-project/specs/tree/master/qos) that supports quality of service on-demand.
 
-* the specification on how to support multiparty / group communication
+* the specification on how to support [multiparty / group communication](https://github.com/reTHINK-project/specs/tree/master/group-communication)
 
 * the specification on how to interoperate with legacy services that are not compliant with reTHINK framework
 
-* the service framework specification that provides some libraries to facilitate the development of Hyperties compliant with the specs.
+* the [service framework specification](https://github.com/reTHINK-project/specs/blob/master/service-framework/readme.md)that provides some libraries to facilitate the development of Hyperties compliant with the specs.
 
 
 
@@ -52,7 +52,7 @@ see table C - 2	specs	concepts
 (also Peer to peer Message Delivery)
  	specs 	 	 
 
-* [Multiparty WebRTC Communication]()
+
 
  	
 * [Policy Specification Language]()
@@ -62,11 +62,10 @@ Administration Page
 this page has not a good title
 (policy management - user interface?) 	specs 	
 
-* [Quality of Service Control]()
+
 	
-* [Service Framework]()
+
  	 
-* [Trust Management and Security]()
 	 	
 * [Mutual Authentication]
 	 	
