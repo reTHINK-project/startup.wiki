@@ -3,8 +3,8 @@
 [**Concepts**](https://github.com/reTHINK-project/startup/wiki/Concepts)
 
 **Specifications**
-* [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
-* bullet2
+> [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
+
 
 **Development**
 * bullet1
