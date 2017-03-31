@@ -26,16 +26,10 @@ This project will enable any type of service delivery through specialized end-to
 </table>
 
 
-#
 
-
-**Toolkits**
-* Hyperty Development Toolkit
-  * Quick start to develop Hyperties
-* Available Hyperties to be used by Apps
-  * Quick start to develop Applications with Hyperties
-  * Hello World: first reThink application
 
 **Surveys**
+
+In order to improve reTHINK framework, your feedback is precious to us:
 * Application development survey
 * Hyperty development survey
