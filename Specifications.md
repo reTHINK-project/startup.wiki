@@ -15,34 +15,25 @@ The [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs)
 * the [service framework specification](https://github.com/reTHINK-project/specs/blob/master/service-framework/readme.md)that provides some libraries to facilitate the development of Hyperties compliant with the specs.
 
 
-
+#
 	 	
 * [Protostub specification
-(also Protocol stub specification) 
- 	specs	 	 
+(also Protocol stub specification) 	 
 	 	
 * [Messaging Node Functional Architecture
-(also Message Node)
- 	specs	 	 
+(also Message Node)	 
 	 	
 * [P2P Data Synchronisation: Reporter - Observer Model
-(also Data Synchronisation Reporter - Observer communication mechanism)
- 	specs	 	 
+(also Data Synchronisation Reporter - Observer communication mechanism)	 
 	 	
 * [P2P Message Delivery
 (also Peer to peer Message Delivery)
- 	specs 	 	 
-
-
-
  	
 * [Policy Specification Language]()
- 	 	 	 
- 	
-Administration Page
+	
+* Administration Page
 this page has not a good title
-(policy management - user interface?) 	specs 	
-
+(policy management - user interface?)
 	
 * [Mutual Authentication]
 	 	
@@ -51,8 +42,6 @@ this page has not a good title
 * [Security analysis of the Hyperty Runtime]()
 
 * [Communication Control Main Workflows]
-(also Communication Control Overview)
- 	specs	tutorials	 
+(also Communication Control Overview) 
 
 * [Procedures to Manage Hyperty Data Objects]()
-	
