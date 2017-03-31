@@ -20,3 +20,4 @@
 * [Quick installation guide](https://github.com/reTHINK-project/specs/blob/master/deployment/readme.md)
 
 **Toolkits**
+* [Hiperty Development Toolkit](https://github.com/reTHINK-project/dev-hyperty-toolkit)
