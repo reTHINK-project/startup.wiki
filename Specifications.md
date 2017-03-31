@@ -17,19 +17,6 @@ The [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs)
 
 
 
-
-
-
-* [Runtime Architecture](https://github.com/reTHINK-project/specs/blob/master/runtime/readme.md) that is used to support Hyperties execution in multiple platforms including browsers, NodeJS and Smartphones.
-
-
-
-* [Hyper-linked Entities - Hyperties
-(also Hyperty Concept Overview)
-	
-specs
-concepts
-tutorials
 	 	 
  	
 * [Protocol on-the-fly (protofly) and Protostubs
@@ -62,29 +49,16 @@ Administration Page
 this page has not a good title
 (policy management - user interface?) 	specs 	
 
-
 	
-
- 	 
-	 	
 * [Mutual Authentication]
 	 	
 * [Secure Communication]()
 
 * [Security analysis of the Hyperty Runtime]()
 
-
 * [Communication Control Main Workflows]
 (also Communication Control Overview)
  	specs	tutorials	 
-* [Hyperty Development 	 	specs	tutorials	development 
 
-* [Application Development]
- 	specs	tutorials	development 
-	 	
-* [Message Nodes and Protostubs Development]
- 	specs	tutorials	 
-	
 * [Procedures to Manage Hyperty Data Objects]()
 	
-* [Quick installation guide of the reThink Platform]()
