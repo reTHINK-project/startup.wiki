@@ -17,11 +17,7 @@
 * [Application Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-apps.md)
 * [Message Nodes and Protostubs Development]()
 
-**Installation**
+**Deployment**
 * [Quick installation guide](https://github.com/reTHINK-project/specs/blob/master/deployment/readme.md)
 
-**Demos**
-
 **Toolkits**
-
-**Surveys**
