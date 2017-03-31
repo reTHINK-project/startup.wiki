@@ -1,13 +1,13 @@
+We provide required tools to develop Hyperties and a few demos. Currently the toolkit can be used to develop hyperties to be executed in the Browser or in the NodeJS:
 
+* [Hyperty Development Toolkit](https://github.com/reTHINK-project/dev-hyperty-toolkit)
 
-Hyperty Development Toolkit	
+* [Hyperty Development Toolkit - wiki](https://github.com/reTHINK-project/dev-hyperty-toolkit/wiki)
 
-Hyperty Development Toolkit - wiki
+* [Quick start to develop Hyperties]()
 
-Quick start to develop Hyperties
+* [Available Hyperties to be used by Apps]()
 
-Available Hyperties to be used by Apps
+* [Hello World: first reThink application](https://github.com/reTHINK-project/dev-app)
 
-Hello World: first reThink application
-
-Quick start to develop Applications with Hyperties
+* [Quick start to develop Applications with Hyperties]()
