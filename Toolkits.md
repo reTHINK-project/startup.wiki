@@ -4,4 +4,4 @@ This section provides required tools to develop Hyperties and a few demos. Curre
 
 * [Available Hyperties](https://github.com/reTHINK-project/dev-hyperty)
 
-* [Quick start to develop Applications with Hyperties]((https://github.com/reTHINK-project/dev-app))
+* [Quick start to develop Applications with Hyperties](https://github.com/reTHINK-project/dev-app)
