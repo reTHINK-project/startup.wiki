@@ -29,7 +29,7 @@ This project will enable any type of service delivery through specialized end-to
 ## Surveys
 
 In order to improve reTHINK framework, your feedback is precious to us:
-* Application development survey
-* Hyperty development survey
+* [Application development survey](https://docs.google.com/forms/d/e/1FAIpQLSeLpZ79p2qKtXEuNk-d_roCWV8W5PuA3jNygBNsOV9LI1Q6lg/viewform)
+* [Hyperty development survey](https://docs.google.com/forms/d/e/1FAIpQLSeNvRJ2JC43rkkby0osANqCzVj_a8se8eB3bQ1ymJ_BncHjMg/viewform)
 
 <br>
