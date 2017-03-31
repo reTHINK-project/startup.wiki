@@ -31,3 +31,5 @@ This project will enable any type of service delivery through specialized end-to
 In order to improve reTHINK framework, your feedback is precious to us:
 * Application development survey
 * Hyperty development survey
+
+<br>
