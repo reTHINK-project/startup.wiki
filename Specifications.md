@@ -16,12 +16,6 @@ The [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs)
 
 
 
-
-	 	 
- 	
-* [Protocol on-the-fly (protofly) and Protostubs
-(also Protocol on-the-fly)
-see table C - 2	specs	concepts 	 
 	 	
 * [Protostub specification
 (also Protocol stub specification) 
