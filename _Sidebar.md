@@ -15,7 +15,6 @@
 * [Communication Control Overview](https://github.com/reTHINK-project/specs/blob/master/tutorials/comm-setup.md)
 * [Hyperty Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-hyperties.md)
 * [Application Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-apps.md)
-* [Message Nodes and Protostubs Development]()
 
 **Deployment**
 * [Quick installation guide](https://github.com/reTHINK-project/specs/blob/master/deployment/readme.md)
