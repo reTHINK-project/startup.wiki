@@ -2,9 +2,10 @@
 
 <img src="https://avatars0.githubusercontent.com/u/10706644?v=3&s=100" alt="Icon" />
 
-The main goal of the reTHINK project is to design and prototype a new, non telecom centric, but Web-centric P2P Service Architecture enabling dynamic trusted relationships among distributed applications called Hyperlinked Entities (“Hyperties”) that support use-cases beyond commoditized telephony such as contextual and social communications, M2M/IoT and content oriented services.
+The reTHINK Framework is a decentralised communication infrastructure (licensed with Apache 2.0) that enables developers to easily build and integrate, communication services that are faster, more effective , more trustful and inherently inter-operable. Write once, deploy anywhere, together with seamless cross domain Interoperability, gives developers and service providers much more freedom to really focus on users' expectations. Ultimately, reTHINK framework is an alternative to current dominant walled garden communication networks that prevent new developers and new service providers from entering in the market and, at the same time, empowers the users with the choice and the management of their private data and identities.
 
-This project will enable any type of service delivery through specialized end-to-end network quality commitments, powered by specialized P2P and/or Cloud services (delivered as SaaS, PaaS or IaaS).
+The reTHINK Framework provides the tools to build a global decentralised network of Hyperlinked Entities (hyperties) that are executed at the edge and trustfully communicates through a Decentralised Messaging Framework.
+
 
 
 ## Index
@@ -25,6 +26,11 @@ This project will enable any type of service delivery through specialized end-to
 <td width="20%">Demos<br><a href="https://github.com/reTHINK-project/startup/wiki/Home/"><img width="42" src="https://github.com/reTHINK-project/startup/blob/draft/demo_icon.png"></a></td></tr>
 </table>
 <br>
+
+## If you are a developer
+
+Developers are all invited to join our Slack channel (send an email to contact@rethink-project.eu ), experiment our demos and build on top of it new Hyperties and / or Applications:
+
 
 ## Surveys
 
