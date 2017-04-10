@@ -2,7 +2,7 @@
 
 [**Concepts**](https://github.com/reTHINK-project/startup/wiki/Concepts)
 
-**Specifications**
+[**Specifications**](https://github.com/reTHINK-project/startup/wiki/Specifications)
 > [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
 
 
