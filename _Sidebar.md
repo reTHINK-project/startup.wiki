@@ -16,8 +16,8 @@
 * [Hyperty Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-hyperties.md)
 * [Application Development](https://github.com/reTHINK-project/specs/blob/master/tutorials/development-of-apps.md)
 
-**Deployment**
+[**Deployment**](https://github.com/reTHINK-project/startup/wiki/Deployment)
 * [Quick installation guide](https://github.com/reTHINK-project/specs/blob/master/deployment/readme.md)
 
-**Toolkits**
+[**Toolkits**](https://github.com/reTHINK-project/startup/wiki/Toolkits)
 * [Hiperty Development Toolkit](https://github.com/reTHINK-project/dev-hyperty-toolkit)
