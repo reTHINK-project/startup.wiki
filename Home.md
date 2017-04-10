@@ -13,7 +13,7 @@ The reTHINK Framework provides the tools to build a global decentralised network
 
 <table>
 <tr valign="top" align="center">
-<td width="20%">Concepts<br><br><a href="https://github.com/reTHINK-project/startup/wiki/Concepts"><img width="23" src="https://github.com/reTHINK-project/startup/blob/draft/lightbulb.png"></a></td>
+<td width="20%">Concepts<br><a href="https://github.com/reTHINK-project/startup/wiki/Concepts"><img width="23" src="https://github.com/reTHINK-project/startup/blob/draft/lightbulb.png"></a></td>
 <td width="20%">Specifications<br><a href="https://github.com/reTHINK-project/startup/wiki/Specifications"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/txt.png"></a></td>
 <td width="20%">Architecture<br><a href="https://github.com/reTHINK-project/startup/wiki/Architecture"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/resources.png"></a></td>
 <td width="20%">Development<br><a href="https://github.com/reTHINK-project/startup/wiki/Development"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/code.png"></a></td>
