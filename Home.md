@@ -20,7 +20,7 @@ The reTHINK Framework provides the tools to build a global decentralised network
 <td width="20%">Deployment<br><a href="https://github.com/reTHINK-project/startup/wiki/Deployment"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/network-construction.png"></a></td>
 </tr>
 <tr valign="top" align="center">
-<td width="20%">Standards<br><a href="https://github.com/reTHINK-project/standards/wiki/Standards/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/home.png"></a></td>
+<td width="20%">Standards<br><a href="https://github.com/reTHINK-project/wiki/Standards/"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/home.png"></a></td>
 <td width="20%">Tutorials<br><a href="https://github.com/reTHINK-project/startup/wiki/Tutorials"><img width="26" src="https://github.com/reTHINK-project/startup/blob/draft/glyphicon-book.png"></a></td>
 <td width="20%">Toolkits<br><a href="https://github.com/reTHINK-project/startup/wiki/Toolkits"><img width="32" src="https://github.com/reTHINK-project/startup/blob/draft/configuration.png"></a></td>
 <td width="20%">Use Cases<br><a href="https://github.com/reTHINK-project/startup/wiki/Use Cases/"><img width="44" src="https://github.com/reTHINK-project/startup/blob/draft/usecase_icon.png"></a></td>
