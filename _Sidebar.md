@@ -6,7 +6,7 @@
 * [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
 
 
-[**Development**](https://github.com/reTHINK-project/startup/wiki/Development)
+[**Framework Development**](https://github.com/reTHINK-project/startup/wiki/Development)
 * bullet1
 * bullet2
 
