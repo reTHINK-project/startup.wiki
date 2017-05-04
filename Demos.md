@@ -1,1 +1,1 @@
-bla
+To view the available demos go to our [live applications](https://rethink-project.eu/rethink-live-applications/).
