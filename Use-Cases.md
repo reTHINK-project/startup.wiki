@@ -17,3 +17,4 @@ List of use cases organized by category:
 
 ### M2M Communication UC
 * #5 [Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Always%20Connected%20in%20Trustful%20Domains%20for%20Multi%20vendor%20devices.md)
+* #6 [Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Seamless%20connected%20from%20different%20but%20Trustful%20domains.md)
