@@ -1,4 +1,4 @@
-List of use cases:
+List of use cases organized by category:
 
 ### H2H Communication UC
 
