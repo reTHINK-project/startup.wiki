@@ -10,6 +10,7 @@ List of use cases organized by category:
 * #67 [H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20QoS.md)
 * #85 [H2H Partial Anonymous Conversation](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Partial%20Anonymous%20Conversation.md)
 * #86 [H2H Multiparty Conversations](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Multiparty%20Conversations.md)
+* #92 [H2H Conversation Browsing](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20Browsing.md)
 
 ### Identity Management
 * #3 [H2H Conversation with decoupled CSP and IdP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20decoupled%20CSP%20and%20IdP.md)
