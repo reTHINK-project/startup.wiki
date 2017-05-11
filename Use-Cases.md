@@ -2,21 +2,21 @@ List of use cases organized by category:
 
 ### H2H Communication UC
 
-* #1 [Conversation with single CSP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20single%20CSP.md)
-* #2 [Inter-domain Manageable Conversation](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20inter-domain%20Manageable%20Conversation.md)
-* #3 [Conversation with decoupled CSP and IdP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20decoupled%20CSP%20and%20IdP.md)
+* #1 [H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20single%20CSP.md)
+* #2 [H2H inter-domain Manageable Conversation](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20inter-domain%20Manageable%20Conversation.md)
+* #3 [H2H Conversation with decoupled CSP and IdP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20decoupled%20CSP%20and%20IdP.md)
 * #4 [Always Connected with the Trusful Ones](https://github.com/reTHINK-project/use-cases/blob/master/docs/Always%20Connected%20with%20the%20Trusful%20Ones.md)
 * #13 [Dynamic Media Server or Media Gateway provisioning](https://github.com/reTHINK-project/use-cases/blob/master/docs/Dynamic%20Media%20Server%20or%20Media%20Gateway%20provisioning.md)
 
 ### Identity Management
 * #81 [User Authentication and Registration](https://github.com/reTHINK-project/use-cases/blob/master/docs/User%20Authentication%20and%20Registration.md)
 * #84 [Service Subscription](https://github.com/reTHINK-project/use-cases/blob/master/docs/Service%20Subscription.md)
-* #3 [Conversation with decoupled CSP and IdP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20decoupled%20CSP%20and%20IdP.md)
+* #3 [H2H Conversation with decoupled CSP and IdP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20decoupled%20CSP%20and%20IdP.md)
 
 ### Trusted Context
 * #4 [Always Connected with the Trusful Ones](https://github.com/reTHINK-project/use-cases/blob/master/docs/Always%20Connected%20with%20the%20Trusful%20Ones.md)
-* #6 [Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Seamless%20connected%20from%20different%20but%20Trustful%20domains.md)
+* #6 [M2M Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Seamless%20connected%20from%20different%20but%20Trustful%20domains.md)
 
 ### M2M Communication UC
-* #5 [Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Always%20Connected%20in%20Trustful%20Domains%20for%20Multi%20vendor%20devices.md)
-* #6 [Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Seamless%20connected%20from%20different%20but%20Trustful%20domains.md)
+* #5 [M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Always%20Connected%20in%20Trustful%20Domains%20for%20Multi%20vendor%20devices.md)
+* #6 [M2M Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Seamless%20connected%20from%20different%20but%20Trustful%20domains.md)
