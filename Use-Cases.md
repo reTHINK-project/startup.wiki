@@ -1,7 +1,6 @@
 List of use cases organized by category:
 
 ### H2H Communication UC
-
 * #1 [H2H Conversation with single CSP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20single%20CSP.md)
 * #2 [H2H inter-domain Manageable Conversation](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20inter-domain%20Manageable%20Conversation.md)
 * #3 [H2H Conversation with decoupled CSP and IdP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20decoupled%20CSP%20and%20IdP.md)
@@ -33,3 +32,6 @@ List of use cases organized by category:
 
 ### Network Connectivity
 * #67 [H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20QoS.md)
+
+### Charging and Billing
+* #91 [Service Recommendation by Business Broker](https://github.com/reTHINK-project/use-cases/blob/master/docs/Service%20Recommendation%20by%20Business%20Broker.md)
