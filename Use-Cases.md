@@ -8,8 +8,8 @@ List of use cases organized by category:
 * #4 [Always Connected with the Trusful Ones](https://github.com/reTHINK-project/use-cases/blob/master/docs/Always%20Connected%20with%20the%20Trusful%20Ones.md)
 
 ### Identity Management
-* #84 [Service Subscription](https://github.com/reTHINK-project/use-cases/blob/master/docs/Service%20Subscription.md)
 * #81 [User Authentication and Registration](https://github.com/reTHINK-project/use-cases/blob/master/docs/User%20Authentication%20and%20Registration.md)
+* #84 [Service Subscription](https://github.com/reTHINK-project/use-cases/blob/master/docs/Service%20Subscription.md)
 * #3 [Conversation with decoupled CSP and IdP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20decoupled%20CSP%20and%20IdP.md)
 
 ### Trusted Context
