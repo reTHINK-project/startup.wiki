@@ -9,13 +9,15 @@ List of use cases organized by category:
 * #13 [Dynamic Media Server or Media Gateway provisioning](https://github.com/reTHINK-project/use-cases/blob/master/docs/Dynamic%20Media%20Server%20or%20Media%20Gateway%20provisioning.md)
 * #38 [Trust](https://github.com/reTHINK-project/use-cases/blob/master/docs/Trust.md)
 * #67 [H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20QoS.md)
+* #85 [H2H Partial Anonymous Conversation](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Partial%20Anonymous%20Conversation.md)
 * #86 [H2H Multiparty Conversations](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Multiparty%20Conversations.md)
 
 ### Identity Management
-* #81 [User Authentication and Registration](https://github.com/reTHINK-project/use-cases/blob/master/docs/User%20Authentication%20and%20Registration.md)
-* #84 [Service Subscription](https://github.com/reTHINK-project/use-cases/blob/master/docs/Service%20Subscription.md)
 * #3 [H2H Conversation with decoupled CSP and IdP](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20decoupled%20CSP%20and%20IdP.md)
 * #38 [Trust](https://github.com/reTHINK-project/use-cases/blob/master/docs/Trust.md)
+* #81 [User Authentication and Registration](https://github.com/reTHINK-project/use-cases/blob/master/docs/User%20Authentication%20and%20Registration.md)
+* #84 [Service Subscription](https://github.com/reTHINK-project/use-cases/blob/master/docs/Service%20Subscription.md)
+* #85 [H2H Partial Anonymous Conversation](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Partial%20Anonymous%20Conversation.md)
 
 ### Trusted Context
 * #4 [Always Connected with the Trusful Ones](https://github.com/reTHINK-project/use-cases/blob/master/docs/Always%20Connected%20with%20the%20Trusful%20Ones.md)
