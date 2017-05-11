@@ -8,6 +8,7 @@ List of use cases organized by category:
 * #4 [Always Connected with the Trusful Ones](https://github.com/reTHINK-project/use-cases/blob/master/docs/Always%20Connected%20with%20the%20Trusful%20Ones.md)
 * #13 [Dynamic Media Server or Media Gateway provisioning](https://github.com/reTHINK-project/use-cases/blob/master/docs/Dynamic%20Media%20Server%20or%20Media%20Gateway%20provisioning.md)
 * #38 [Trust](https://github.com/reTHINK-project/use-cases/blob/master/docs/Trust.md)
+* #67 [H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20QoS.md)
 
 ### Identity Management
 * #81 [User Authentication and Registration](https://github.com/reTHINK-project/use-cases/blob/master/docs/User%20Authentication%20and%20Registration.md)
@@ -26,3 +27,6 @@ List of use cases organized by category:
 
 ### Human Context
 * #64 [Human Context Presence Management](https://github.com/reTHINK-project/use-cases/blob/master/docs/Human%20Context%20Presence%20Management.md)
+
+### Network Connectivity
+* #67 [H2H Conversation with QoS](https://github.com/reTHINK-project/use-cases/blob/master/docs/H2H%20Conversation%20with%20QoS.md)
