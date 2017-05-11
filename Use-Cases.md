@@ -16,6 +16,7 @@ List of use cases organized by category:
 ### Trusted Context
 * #4 [Always Connected with the Trusful Ones](https://github.com/reTHINK-project/use-cases/blob/master/docs/Always%20Connected%20with%20the%20Trusful%20Ones.md)
 * #6 [M2M Seamless connected from different but Trustful domains](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Seamless%20connected%20from%20different%20but%20Trustful%20domains.md)
+* #27 [Validation of trust](https://github.com/reTHINK-project/use-cases/blob/master/docs/Validation%20of%20trust.md)
 
 ### M2M Communication UC
 * #5 [M2M Always Connected in Trustful Domains for Multi vendor devices](https://github.com/reTHINK-project/use-cases/blob/master/docs/M2M%20Always%20Connected%20in%20Trustful%20Domains%20for%20Multi%20vendor%20devices.md)
