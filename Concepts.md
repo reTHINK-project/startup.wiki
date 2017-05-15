@@ -2,7 +2,7 @@
 
 The reTHINK framework introduces a new communication paradigm called **Decentralized Communications** which enables cross-domain communication services to trustfully use peer-to-peer networks.
 Decentralized Communication services are inherently inter-operable without the need to standardize protocols or service APIs.
-Decentralized Communications can be applied to any kind of communication, including human-to-human, human-to-things, and things-to-things communication. More information [here](https://github.com/reTHINK-project/startup/concepts/readme.md).
+Decentralized Communications can be applied to any kind of communication, including human-to-human, human-to-things, and things-to-things communication. More information [here](https://github.com/reTHINK-project/startup/blob/master/concepts/readme.md).
 
 **Protocol on-the-fly (Protofly)** - provides transport interoperability without requiring the standardization of messaging protocols.
 Protocol on-the-fly leverages the code on-demand support by Web runtimes (eg Javascript), to dynamically select, load and instantiate the most appropriate protocol stack during run-time. Such characteristic enables protocols to be selected at run-time and not at design time, enabling protocol interoperability among distributed services, promoting loosely coupled service architectures, optimising resources spent by avoiding the need to have Protocol Gateways in service's middleware as well as minimising standardisation efforts. More information [here](https://github.com/reTHINK-project/startup/concepts/protofly.md).
