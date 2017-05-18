@@ -23,7 +23,7 @@ As soon as the Reporter performs changes to Data Objects, they are immediately p
 
 **References**
 
-* **Microservices** - a particular way of designing software applications as suites of independently deployable services ("Microservice Architecture"). While there is no precise definition of this architectural style, there are certain common characteristics around organization around business capability, automated deployment, intelligence in the endpoints, and decentralized control of languages and data. https://martinfowler.com/articles/microservices.html
+* **Microservices** - a particular way of designing software applications as suites of independently deployable services ("Microservice Architecture"). While there is no precise definition of this architectural style, there are certain common characteristics around organization around business capability, automated deployment, intelligence in the endpoints, and decentralized control of languages and data - https://martinfowler.com/articles/microservices.html
 
 * Distributed Communications Networks - http://www.rand.org/pubs/research_memoranda/RM3420.html
 
