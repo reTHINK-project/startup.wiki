@@ -6,7 +6,7 @@ Therefore, the Registry serves as a location manager and is used for user discov
 Hyperties running in different devices communicate through Service Providers' Messaging Node or through P2P channels.
 Communications between Hyperties are secured with tokens generated and validated by independent Identity Providers through IdP Proxies that are dynamically deployed to the users' endpoints from a Catalogue Support Service.
 
-![reTHINK Framework Architecture](Arch.png)
+![reTHINK Framework Architecture](https://github.com/reTHINK-project/startup/tree/master/architecture/Arch.png)
 
 **Hyperty Runtime -** The Hyperty Runtime supports the execution of Hyperties providing all required functionalities to securely manage its life-cycle, only consuming back-end support Services when strictly required.
 The Runtime design enables the reuse of the core runtime components through different platforms including Browsers, Standalone Mobile Application, Network Side Application Servers and more constrained M2M/IoT standalone devices.
