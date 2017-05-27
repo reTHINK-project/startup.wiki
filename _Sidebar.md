@@ -2,13 +2,14 @@
 
 [**Concepts**](https://github.com/reTHINK-project/startup/wiki/Concepts)
 
+[**Toolkits and Libraries**](https://github.com/reTHINK-project/startup/wiki/Toolkits)
+* [Hiperty Development Toolkit](https://github.com/reTHINK-project/dev-hyperty-toolkit)
+* [Hyperty Framework APIs](https://github.com/reTHINK-project/specs/tree/master/service-framework)
+
 [**Specifications**](https://github.com/reTHINK-project/startup/wiki/Specifications)
 * [reTHINK Framework Specifications](https://github.com/reTHINK-project/specs/blob/master/README.md)
 
-
-[**Framework Development**](https://github.com/reTHINK-project/startup/wiki/Development)
-* bullet1
-* bullet2
+[**Framework Development**](https://github.com/reTHINK-project/startup/wiki/Framework-Development)
 
 [**Tutorials**](https://github.com/reTHINK-project/startup/wiki/Tutorials)
 * [Hyperty Concept Overview](https://github.com/reTHINK-project/specs/blob/master/tutorials/hyperty.md)
@@ -19,5 +20,3 @@
 [**Deployment**](https://github.com/reTHINK-project/startup/wiki/Deployment)
 * [Quick installation guide](https://github.com/reTHINK-project/specs/blob/master/deployment/readme.md)
 
-[**Toolkits**](https://github.com/reTHINK-project/startup/wiki/Toolkits)
-* [Hiperty Development Toolkit](https://github.com/reTHINK-project/dev-hyperty-toolkit)
