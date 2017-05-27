@@ -8,3 +8,4 @@ A set of tutorials is provided to support the development of Hyperties, Apps and
   * [Messaging-framework - overview](https://github.com/reTHINK-project/specs/blob/master/messaging-framework/readme.md)
   * [Messaging Node design guide](https://github.com/reTHINK-project/specs/blob/master/messaging-framework/msg-node-design.md)
   * [Specification of the Protocol stub](https://github.com/reTHINK-project/specs/blob/master/messaging-framework/stub-specification.md)
+  * [Recommendations for the Development of Message Nodes](https://github.com/reTHINK-project/specs/blob/master/tutorials/msg-node-development-recommendations.md)
