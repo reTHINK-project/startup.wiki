@@ -2,19 +2,19 @@
 
 A reference implementation to support the initial Specification is provided:
 
-•	[Core Runtime Source Code and Manuals](https://github.com/reTHINK-project/dev-runtime-core)
+*	[Core Runtime Source Code and Manuals](https://github.com/reTHINK-project/dev-runtime-core)
 
-•	[Runtime for Browser Source Code and Manuals](https://github.com/reTHINK-project/dev-runtime-browser)
+*	[Runtime for Browser Source Code and Manuals](https://github.com/reTHINK-project/dev-runtime-browser)
 
-•	[Runtime for NodeJS Source Code and Manuals](https://github.com/reTHINK-project/dev-runtime-nodejs)
+*	[Runtime for NodeJS Source Code and Manuals](https://github.com/reTHINK-project/dev-runtime-nodejs)
 
-•	[Message Node for Vertx.io Source Code and Manuals](https://github.com/reTHINK-project/dev-msg-node-vertx)
+*	[Message Node for Vertx.io Source Code and Manuals](https://github.com/reTHINK-project/dev-msg-node-vertx)
 
-•	[NoMatrix Message Node Source Code and Manuals](https://github.com/reTHINK-project/dev-msg-node-nomatrix)
+*	[NoMatrix Message Node Source Code and Manuals](https://github.com/reTHINK-project/dev-msg-node-nomatrix)
 
-•	[Message Node for NodeJS Source Code and Manuals](https://github.com/reTHINK-project/dev-msg-node-nodejs)
+*	[Message Node for NodeJS Source Code and Manuals](https://github.com/reTHINK-project/dev-msg-node-nodejs)
 
-•	[Service Framework Source Code and Manuals](https://github.com/reTHINK-project/dev-service-framework)
+*	[Service Framework Source Code and Manuals](https://github.com/reTHINK-project/dev-service-framework)
 
 * [Development Toolkit Source Code and Manuals](https://github.com/reTHINK-project/dev-hyperty-toolkit)
 
